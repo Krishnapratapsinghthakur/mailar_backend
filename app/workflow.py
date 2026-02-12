@@ -37,6 +37,10 @@ def draft_node(state: GraphState):
     2. Highlight relevant skills from the resume that match the job title.
     3. Keep it concise (under 200 words).
     4. Have a subject line.
+    5. IMPORTANT: Use the following placeholders exactly as written where appropriate:
+       - {{{{NAME}}}} for the recipient's name
+       - {{{{JOB_POSITION}}}} for the job position
+       - {{{{COMPANY_NAME}}}} for the company name
     
     Output ONLY the email body (including Subject line).
     """
@@ -63,6 +67,7 @@ def refine_node(state: GraphState):
     1. Making the opening hook stronger.
     2. Ensuring the tone is confident but polite.
     3. Removing any fluff.
+    4. CRITICAL: Ensure the placeholders {{{{NAME}}}}, {{{{JOB_POSITION}}}}, and {{{{COMPANY_NAME}}}} are PRESERVED exactly as is. Do not replace them with fictional data.
     
     Output ONLY the final polished email.
     """

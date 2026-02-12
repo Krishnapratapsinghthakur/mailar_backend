@@ -24,3 +24,9 @@ class EmailResponse(BaseModel):
 class EmailDelete(BaseModel):
     """Request body for deleting an email record."""
     email: str
+
+
+class EmailBulkSend(BaseModel):
+    """Request body for sending a specific email to all recipients."""
+    subject: str
+    body: str
